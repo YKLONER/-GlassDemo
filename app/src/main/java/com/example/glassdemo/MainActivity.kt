@@ -63,7 +63,6 @@ fun GlassCard(state: HazeState, title: String, subtitle: String) {
             .clip(RoundedCornerShape(28.dp))
             .hazeChild(
                 state = state,
-                shape = RoundedCornerShape(28.dp),
                 style = HazeStyle(
                     tint = HazeTint(Color.White.copy(alpha = 0.25f)),
                     blurRadius = 24.dp
